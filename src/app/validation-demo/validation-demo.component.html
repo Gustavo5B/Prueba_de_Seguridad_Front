@@ -1,0 +1,21 @@
+<h2>Validación de Entradas</h2>
+
+<p><strong>Formulario SIN validación</strong></p>
+
+<form (ngSubmit)="submitInsecure()">
+  <label>
+    Nombre:
+    <input type="text" [(ngModel)]="username" name="username">
+  </label>
+
+  <br><br>
+
+  <button type="submit">Enviar</button>
+</form>
+
+<hr>
+
+<p><strong>Salida:</strong></p>
+
+<!-- ❌ MUESTRA LO QUE EL USUARIO MANDA COMO HTML -->
+<div [innerHTML]="result"></div>
